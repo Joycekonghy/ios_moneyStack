@@ -1,0 +1,6 @@
+framework module Pods_moneystack {
+  umbrella header "Pods-moneystack-umbrella.h"
+
+  export *
+  module * { export * }
+}

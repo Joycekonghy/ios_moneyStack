@@ -1,0 +1,76 @@
+  Preparing
+
+Analyzing dependencies
+
+Inspecting targets to integrate
+  Using `ARCHS` setting to build architectures of target `Pods-moneystack`: (``)
+
+Finding Podfile changes
+  - Google-Mobile-Ads-SDK
+
+Resolving dependencies of `Podfile`
+  CDN: trunk Relative path: CocoaPods-version.yml exists! Returning local because checking is only performed in repo update
+  CDN: trunk Relative path: all_pods_versions_5_9_a.txt exists! Returning local because checking is only performed in repo update
+  CDN: trunk Relative path: Specs/5/9/a/Google-Mobile-Ads-SDK/12.8.0/Google-Mobile-Ads-SDK.podspec.json exists! Returning local because checking is only performed in repo update
+  CDN: trunk Relative path: Specs/5/9/a/Google-Mobile-Ads-SDK/12.8.0/Google-Mobile-Ads-SDK.podspec.json exists! Returning local because checking is only performed in repo update
+  CDN: trunk Relative path: all_pods_versions_7_e_f.txt exists! Returning local because checking is only performed in repo update
+  CDN: trunk Relative path: Specs/7/e/f/GoogleUserMessagingPlatform/3.0.0/GoogleUserMessagingPlatform.podspec.json exists! Returning local because checking is only performed in repo update
+  CDN: trunk Relative path: Specs/7/e/f/GoogleUserMessagingPlatform/3.0.0/GoogleUserMessagingPlatform.podspec.json exists! Returning local because checking is only performed in repo update
+
+Comparing resolved specification to the sandbox manifest
+  - Google-Mobile-Ads-SDK
+  - GoogleUserMessagingPlatform
+
+Downloading dependencies
+
+-> Using Google-Mobile-Ads-SDK (12.8.0)
+
+-> Using GoogleUserMessagingPlatform (3.0.0)
+  - Running pre install hooks
+  - Running pre integrate hooks
+
+Generating Pods project
+  - Creating Pods project
+  - Installing files into Pods project
+    - Adding source files
+    - Adding frameworks
+    - Adding libraries
+    - Adding resources
+    - Linking headers
+  - Installing Pod Targets
+    - Installing target `Google-Mobile-Ads-SDK` iOS 12.0
+      - Generating Info.plist file at `Pods/Target Support Files/Google-Mobile-Ads-SDK/ResourceBundle-GoogleMobileAdsResources-Google-Mobile-Ads-SDK-Info.plist`
+      - Generating module map file at `Pods/Target Support Files/Google-Mobile-Ads-SDK/Google-Mobile-Ads-SDK.modulemap`
+      - Generating umbrella header at `Pods/Target Support Files/Google-Mobile-Ads-SDK/Google-Mobile-Ads-SDK-umbrella.h`
+      - Generating Info.plist file at `Pods/Target Support Files/Google-Mobile-Ads-SDK/Google-Mobile-Ads-SDK-Info.plist`
+      - Generating dummy source at `Pods/Target Support Files/Google-Mobile-Ads-SDK/Google-Mobile-Ads-SDK-dummy.m`
+    - Installing target `GoogleUserMessagingPlatform` iOS 12.0
+      - Generating Info.plist file at `Pods/Target Support Files/GoogleUserMessagingPlatform/ResourceBundle-UserMessagingPlatformResources-GoogleUserMessagingPlatform-Info.plist`
+  - Installing Aggregate Targets
+    - Installing target `Pods-moneystack` iOS 18.0
+      - Generating Info.plist file at `Pods/Target Support Files/Pods-moneystack/Pods-moneystack-Info.plist`
+      - Generating module map file at `Pods/Target Support Files/Pods-moneystack/Pods-moneystack.modulemap`
+      - Generating umbrella header at `Pods/Target Support Files/Pods-moneystack/Pods-moneystack-umbrella.h`
+      - Generating dummy source at `Pods/Target Support Files/Pods-moneystack/Pods-moneystack-dummy.m`
+  - Integrating targets
+
+Integrating target `Google-Mobile-Ads-SDK`
+    Adding Build Phase '[CP] Copy XCFrameworks' to project.
+
+Integrating target `GoogleUserMessagingPlatform`
+    Adding Build Phase '[CP] Copy XCFrameworks' to project.
+  - Generating deterministic UUIDs
+  - Stabilizing target UUIDs
+  - Running post install hooks
+  - Writing Xcode project file to `Pods/Pods.xcodeproj`
+  Cleaning up sandbox directory
+
+Integrating client project
+
+Integrating target `Pods-moneystack` (`moneystack.xcodeproj` project)
+  - Running post integrate hooks
+  - Writing Lockfile in `Podfile.lock`
+  - Writing Manifest in `Pods/Manifest.lock`
+  CDN: trunk Relative path: CocoaPods-version.yml exists! Returning local because checking is only performed in repo update
+
+-> Pod installation complete! There is 1 dependency from the Podfile and 2 total pods installed.
